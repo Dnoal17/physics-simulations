@@ -1,0 +1,11 @@
+--- Laplace Box Validation ---
+Jacobi iterations      : 3263
+Gauss-Seidel iterations: 1820
+SOR iterations         : 261
+SOR Max error          : 0.0100 V
+SOR RMS error          : 0.0045 V
+
+--- Convergence Study O(h^2) ---
+h = 0.0500 | Max error = 0.0711 V
+h = 0.0250 | Max error = 0.0171 V
+h = 0.0125 | Max error = 0.0040 V
