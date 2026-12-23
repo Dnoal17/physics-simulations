@@ -43,7 +43,8 @@ def energy(inputs, parameters):
         + 0.5 * m2 * (l2 * omega2)**2
         + m2 * l2 * l1 * omega1 * omega2 * m.cos(delta)
         )
-    
+
+    # Zero of potential defined at the minimum hight of the pendulum
     V = (m1 + m2) * g * l1 * (1 - m.cos(theta1)) + m2 * g * l2 * (1 - m.cos(theta2))    
     
     E = K + V
@@ -63,11 +64,11 @@ def simulate(y0, parameters, t_max, dt):
     K = np.zeros(n_steps + 1)
     V = np.zeros(n_steps + 1)
 
-    #Initialize
+    #Initialize the outputs
     y[0] = y0
     K[0], V[0], E[0] = energy(y[0], parameters)
 
-    # Define the function derivad the way needed for the rk4 algortihm
+    # Define the function derivad the way needed for the rk4 algortihm (find algorithm in numerical methods repostory)
     def derivad(t_i,y_i):
 
         return euler_lagrange(y_i, parameters)

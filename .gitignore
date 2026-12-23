@@ -1,3 +1,20 @@
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# VS Code (rutas y configuración local)
+.vscode/
+
+# Archivos compilados (por si usas Fortran más adelante)
+*.o
+*.mod
+*.exe
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
